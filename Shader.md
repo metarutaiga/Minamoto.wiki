@@ -1,6 +1,6 @@
 |Extension        |Year      |Card            |Reference|
 |-----------------|----------|----------------|---------|
-|Register Combiner|11/02/1999|NVIDIA RIVA TNT |https://developer.download.nvidia.com/assets/gamedev/docs/combiners.pdf|
+|Register Combiner|11/02/1999|NVIDIA RIVA TNT |[Link](https://developer.download.nvidia.com/assets/gamedev/docs/combiners.pdf)|
 |Vertex Program   |11/15/2000|NVIDIA GeForce 3|         |
 |Texture Shaders  |03/??/2001|NVIDIA GeForce 3|         |
 
