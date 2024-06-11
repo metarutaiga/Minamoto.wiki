@@ -60,6 +60,10 @@ texbeml t1, t0	;		v’ = v + mat10*t0.r + mat11*t0.g
 		; and then samples at u’,v’  t0.b is ignored
 		; then applies luminance correction
 ```
+* TEXBRDF
+> Takes as input the results from the two previous texture stages (t0,t1).
+> Treating both 32-bit results as two unsigned 16-bit numbers on 0.0 .. 1.0,  (h0,l0, h1,l1), perform a 3D texture lookup using texture coordinates ( h0, h1, (signed)(l0 - l1) ).
+> When the two previous texture stages contain angular coordinates of the eye and normal vectors, this mode can be used to calculate Isotropic BRDF’s.
 * TEXREG2AR
 * TEXREG2GB
 * TEXM3x2PAD
@@ -69,3 +73,9 @@ texbeml t1, t0	;		v’ = v + mat10*t0.r + mat11*t0.g
 * TEXM3x3DIFF
 * TEXM3x3SPEC
 * TEXM3x3VSPEC
+* TEXREG2RGB
+* TEXDP3TEX
+* TEXM3x2DEPTH
+* TEXDP3
+* TEXM3x3
+* TEXDEPTH
