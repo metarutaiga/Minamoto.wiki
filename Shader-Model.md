@@ -1,14 +1,14 @@
 # Vertex Shader
-|        |         |  |vs 1.0|vs 1.1|
-|--------|---------|--|------|------|
-|Operator|Total    |  |128   |128   |
-|Register|Temporary|RW|12 / 3|12 / 3|
-|        |Input    |RO|16 / 1|16 / 1|
-|        |Constant |RO|96 / 1|96 / 1|
-|        |Address  |WO|0     |1     |
-|        |Texture  |WO|8     |8     |
-|        |Attribute|WO|2     |2     |
-|        |Raster   |WO|3     |3     |
+|        |         |  |vs 1.0|vs 1.1|vs 2.0 |
+|--------|---------|--|------|------|-------|
+|Operator|Total    |  |128   |128   |256    |
+|Register|Temporary|RW|12 / 3|12 / 3|       |
+|        |Input    |RO|16 / 1|16 / 1|       |
+|        |Constant |RO|96 / 1|96 / 1|256 / 1|
+|        |Address  |WO|0     |1     |       |
+|        |Texture  |WO|8     |8     |       |
+|        |Attribute|WO|2     |2     |       |
+|        |Raster   |WO|3     |3     |       |
 # Pixel Shader
 |        |         |  |ps 1.0    |ps 1.1|ps 1.2|ps 1.3|ps 1.4    |ps 2.0|
 |--------|---------|--|----------|------|------|------|----------|------|
