@@ -22,7 +22,7 @@
 # History
 ## ps 1.1
 * the Input Register has 2 read port.
-* the Texture Register has 2 read port and readwrite.
+* the Texture Register has 2 read port and read-write.
 * the Destination Register can be co-issued.
 * the TEX depends Total operations.
 * the TEXBEM reduce to 1 from 2 operations.
@@ -33,4 +33,5 @@
 ## ps 1.3
 * Added TEXM3x2DEPTH texture instruction.
 ## ps 1.4
+* the Texture Register has 1 read port and read only.
 * Remove all texture instructions, except TEXCRD / TEXDEPTH / TEXKILL / TEXLD.
