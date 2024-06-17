@@ -6,9 +6,10 @@
 |Vertex Program     |11/15/2000|NVIDIA GeForce 3  |         |
 |Texture Shaders    |03/??/2001|NVIDIA GeForce 3  |         |
 
-|Language|Year      |Company. |
-|--------|----------|---------|
-|nvparse |11/15/2001|NVIDIA   |
-|Cg      |06/13/2002|NVIDIA   |
-|HLSL    |12/12/2002|Microsoft|
+|Language|Year      |Company  |Reference|
+|--------|----------|---------|---------|
+|RTSL    |03/29/2000|Stanford |[ling](https://graphics.stanford.edu/projects/shading/dist)|
+|nvparse |11/15/2001|NVIDIA   |         |
+|Cg      |06/13/2002|NVIDIA   |         |
+|HLSL    |12/12/2002|Microsoft|         |
 
