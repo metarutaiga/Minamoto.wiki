@@ -27,9 +27,9 @@
 * the TEX depends Total operations.
 * the TEXBEM reduce to 1 from 2 operations.
 ## ps 1.2
+* the Texture Register has 3 read port and readwrite.
 * Added CMP / DP4 arithmetic instruction.
 * Added TEXDP3 / TEXDP3TEX / TEXM3x3 / TEXREG2RGB texture instruction.
-* the Texture Register has 3 read port.
 ## ps 1.3
 * Added TEXM3x2DEPTH texture instruction.
 ## ps 1.4
