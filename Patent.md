@@ -8,3 +8,4 @@
 |      |09/456,104 |12/06/1999|06/03/2003|US 6,573,900 [Method, apparatus and article of manufacture for a sequencer in a transform/lighting module capable of processing multiple independent execution threads](https://patents.google.com/patent/US6573900B1)|
 |      |09/454,505 |12/06/1999|11/18/2003|US 6,650,325 [Method, apparatus and article of manufacture for boustrophedonic rasterization](https://patents.google.com/patent/US6650325B1)|
 |      |09/455,728 |12/06/1999|07/20/2004|US 6,765,575 [Clip-less rasterization using line equation-based traversal](https://patents.google.com/patent/US6765575B1)|
+|      |09/586,249 |05/31/2000|04/24/2007|US 7,209,140 [System, method and article of manufacture for a programmable vertex processing model with instruction set](https://patents.google.com/patent/US7209140B1)|
