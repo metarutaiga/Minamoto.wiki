@@ -1,6 +1,5 @@
 |Target|Application|Filed     |Date      |Patent|
 |------|-----------|----------|----------|------|
-|      |09/220,156 |12/23/1998|07/09/2002|US 6,417,858 [Processor for geometry transformations and lighting calculations](https://patents.google.com/patent/US6417858B1)|
 |      |09/273,826 |03/22/1999|01/30/2001|US 6,181,352 [Graphics pipeline selectively providing multiple pixels or multiple textures](https://patents.google.com/patent/US6181352B1)|
 |      |09/273,975 |03/22/1999|12/25/2001|US 6,333,744 [Graphics pipeline including combiner stages](https://patents.google.com/patent/US6333744B1)|
 |      |09/274,985 |03/23/1999|10/02/2001|US 6,297,833 [Bump mapping in a computer graphics pipeline](https://patents.google.com/patent/US6297833B1)|
