@@ -1,9 +1,9 @@
 |Target|Application|Filed     |Date      |Patent|
 |------|-----------|----------|----------|------|
 |      |09/220,156 |12/23/1998|07/09/2002|US 6,417,858 [Processor for geometry transformations and lighting calculations](https://patents.google.com/patent/US6417858B1)|
-|3dfx  |09/273,826 |03/22/1999|01/30/2001|US 6,181,352 [Graphics pipeline selectively providing multiple pixels or multiple textures](https://patents.google.com/patent/US6181352B1)|
-|3dfx  |09/273,975 |03/22/1999|12/25/2001|US 6,333,744 [Graphics pipeline including combiner stages](https://patents.google.com/patent/US6333744B1)|
-|3dfx  |09/274,985 |03/23/1999|10/02/2001|US 6,297,833 [Bump mapping in a computer graphics pipeline](https://patents.google.com/patent/US6297833B1)|
+|      |09/273,826 |03/22/1999|01/30/2001|US 6,181,352 [Graphics pipeline selectively providing multiple pixels or multiple textures](https://patents.google.com/patent/US6181352B1)|
+|      |09/273,975 |03/22/1999|12/25/2001|US 6,333,744 [Graphics pipeline including combiner stages](https://patents.google.com/patent/US6333744B1)|
+|      |09/274,985 |03/23/1999|10/02/2001|US 6,297,833 [Bump mapping in a computer graphics pipeline](https://patents.google.com/patent/US6297833B1)|
 |      |09/454,505 |12/06/1999|11/18/2003|US 6,650,325 [Method, apparatus and article of manufacture for boustrophedonic rasterization](https://patents.google.com/patent/US6650325B1)|
 |      |09/454,516 |12/06/1999|03/06/2001|US 6,198,488 [Transform, lighting and rasterization system embodied on a single semiconductor platform](https://patents.google.com/patent/US6198488B1)|
 |      |09/454,518 |12/06/1999|03/15/2005|US 6,867,780 [System, method and article of manufacture for allowing direct memory access to graphics vertex data while bypassing a processor](https://patents.google.com/patent/US6867780B1)|
@@ -21,3 +21,6 @@
 |      |09/877,852 |06/08/2001|05/17/2005|US 6,894,687 [System, method and computer program product for vertex attribute aliasing in a graphics pipeline](https://patents.google.com/patent/US6894687B1)|
 |      |09/885,242 |06/19/2001|04/20/2004|US 6,724,394 [Programmable pixel shading architecture](https://patents.google.com/patent/US6724394B1)|
 |      |09/885,382 |06/19/2001|03/22/2005|US 6,870,540 [System, method and computer program product for a programmable pixel processing model with instruction set](https://patents.google.com/patent/US6870540B1)|
+|      |09/960,630 |09/20/2001|01/18/2005|US 6,844,880 [System, method and computer program product for an improved programmable vertex processing model with instruction set](https://patents.google.com/patent/US6844880B1)|
+|      |09/977,522 |10/12/2001|12/16/2003|US 6,664,963 [System, method and computer program product for programmable shading using pixel shaders](https://patents.google.com/patent/US6664963B1)|
+|      |09/996,502 |11/27/2001|02/01/2005|US 6,850,243 [System, method and computer program product for texture address operations based on computations involving other textures](https://patents.google.com/patent/US6850243B1)|
