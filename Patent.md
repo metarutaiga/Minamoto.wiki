@@ -2,14 +2,14 @@
 |------|-----------|----------|----------|------|
 |      |09/273,975 |03/22/1999|12/25/2001|US 6,333,744 [Graphics pipeline including combiner stages](https://patents.google.com/patent/US6333744B1)|
 |      |09/274,985 |03/23/1999|10/02/2001|US 6,297,833 [Bump mapping in a computer graphics pipeline](https://patents.google.com/patent/US6297833B1)|
-|      |09/454,516 |12/06/1999|03/06/2001|US 6,198,488 [Transform, lighting and rasterization system embodied on a single semiconductor platform](https://patents.google.com/patent/US6198488B1)|
-|      |09/456,102 |12/06/1999|03/05/2002|US 6,353,439 [System, method and computer program product for a blending operation in a transform module of a computer graphics pipeline](https://patents.google.com/patent/US6353439B1)|
-|      |09/454,524 |12/06/1999|07/09/2002|US 6,417,851 [Method and apparatus for lighting module in a graphics processor](https://patents.google.com/patent/US6417851B1)|
-|      |09/455,305 |12/06/1999|01/07/2003|US 6,504,542 [Method, apparatus and article of manufacture for area rasterization using sense points](https://patents.google.com/patent/US6504542B1)|
-|      |09/454,525 |12/06/1999|02/04/2003|US 6,515,671 [Method, apparatus and article of manufacture for a vertex attribute buffer in a graphics processor](https://patents.google.com/patent/US6515671B1)|
-|      |09/456,104 |12/06/1999|06/03/2003|US 6,573,900 [Method, apparatus and article of manufacture for a sequencer in a transform/lighting module capable of processing multiple independent execution threads](https://patents.google.com/patent/US6573900B1)|
 |      |09/454,505 |12/06/1999|11/18/2003|US 6,650,325 [Method, apparatus and article of manufacture for boustrophedonic rasterization](https://patents.google.com/patent/US6650325B1)|
+|      |09/454,516 |12/06/1999|03/06/2001|US 6,198,488 [Transform, lighting and rasterization system embodied on a single semiconductor platform](https://patents.google.com/patent/US6198488B1)|
+|      |09/454,524 |12/06/1999|07/09/2002|US 6,417,851 [Method and apparatus for lighting module in a graphics processor](https://patents.google.com/patent/US6417851B1)|
+|      |09/454,525 |12/06/1999|02/04/2003|US 6,515,671 [Method, apparatus and article of manufacture for a vertex attribute buffer in a graphics processor](https://patents.google.com/patent/US6515671B1)|
+|      |09/455,305 |12/06/1999|01/07/2003|US 6,504,542 [Method, apparatus and article of manufacture for area rasterization using sense points](https://patents.google.com/patent/US6504542B1)|
 |      |09/455,728 |12/06/1999|07/20/2004|US 6,765,575 [Clip-less rasterization using line equation-based traversal](https://patents.google.com/patent/US6765575B1)|
+|      |09/456,102 |12/06/1999|03/05/2002|US 6,353,439 [System, method and computer program product for a blending operation in a transform module of a computer graphics pipeline](https://patents.google.com/patent/US6353439B1)|
+|      |09/456,104 |12/06/1999|06/03/2003|US 6,573,900 [Method, apparatus and article of manufacture for a sequencer in a transform/lighting module capable of processing multiple independent execution threads](https://patents.google.com/patent/US6573900B1)|
 |      |09/585,809 |05/31/2000|03/11/2003|US 6,532,013 [System, method and article of manufacture for pixel shaders for programmable shading](https://patents.google.com/patent/US6532013B1)|
 |      |09/586,249 |05/31/2000|04/24/2007|US 7,209,140 [System, method and article of manufacture for a programmable vertex processing model with instruction set](https://patents.google.com/patent/US7209140B1)|
 |      |09/885,242 |06/19/2001|04/20/2004|US 6,724,394 [Programmable pixel shading architecture](https://patents.google.com/patent/US6724394B1)|
