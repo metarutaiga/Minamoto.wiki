@@ -23,4 +23,3 @@
 |      |09/885,382 |06/19/2001|03/22/2005|US 6,870,540 [System, method and computer program product for a programmable pixel processing model with instruction set](https://patents.google.com/patent/US6870540B1)|
 |      |09/960,630 |09/20/2001|01/18/2005|US 6,844,880 [System, method and computer program product for an improved programmable vertex processing model with instruction set](https://patents.google.com/patent/US6844880B1)|
 |      |09/977,522 |10/12/2001|12/16/2003|US 6,664,963 [System, method and computer program product for programmable shading using pixel shaders](https://patents.google.com/patent/US6664963B1)|
-|      |09/996,502 |11/27/2001|02/01/2005|US 6,850,243 [System, method and computer program product for texture address operations based on computations involving other textures](https://patents.google.com/patent/US6850243B1)|
