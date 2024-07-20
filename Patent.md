@@ -16,5 +16,6 @@
 |      |09/730,652 |12/05/2000|01/29/2002|US 6,342,888 [Graphics processing unit with an integrated fog and blending operation](https://patents.google.com/patent/US6342888B1)|
 |      |09/877,348 |06/08/2001|02/24/2004|US 6,697,064 [System, method and computer program product for matrix tracking during vertex processing in a graphics pipeline](https://patents.google.com/patent/US6697064B1)|
 |      |09/877,851 |06/08/2001|01/09/2007|US 7,162,716 [Software emulator for optimizing application-programmable vertex processing](https://patents.google.com/patent/US7162716B2)|
+|      |09/877,852 |06/08/2001|05/17/2005|US 6,894,687 [System, method and computer program product for vertex attribute aliasing in a graphics pipeline](https://patents.google.com/patent/US6894687B1)|
 |      |09/885,242 |06/19/2001|04/20/2004|US 6,724,394 [Programmable pixel shading architecture](https://patents.google.com/patent/US6724394B1)|
 |      |09/885,382 |06/19/2001|03/22/2005|US 6,870,540 [System, method and computer program product for a programmable pixel processing model with instruction set](https://patents.google.com/patent/US6870540B1)|
