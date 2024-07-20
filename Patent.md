@@ -4,6 +4,7 @@
 |      |09/274,985 |03/23/1999|10/02/2001|US 6,297,833 [Bump mapping in a computer graphics pipeline](https://patents.google.com/patent/US6297833B1)|
 |      |09/454,505 |12/06/1999|11/18/2003|US 6,650,325 [Method, apparatus and article of manufacture for boustrophedonic rasterization](https://patents.google.com/patent/US6650325B1)|
 |      |09/454,516 |12/06/1999|03/06/2001|US 6,198,488 [Transform, lighting and rasterization system embodied on a single semiconductor platform](https://patents.google.com/patent/US6198488B1)|
+|      |09/454,518 |12/06/1999|03/15/2005|US 6,867,780 [System, method and article of manufacture for allowing direct memory access to graphics vertex data while bypassing a processor](https://patents.google.com/patent/US6867780B1)|
 |      |09/454,524 |12/06/1999|07/09/2002|US 6,417,851 [Method and apparatus for lighting module in a graphics processor](https://patents.google.com/patent/US6417851B1)|
 |      |09/454,525 |12/06/1999|02/04/2003|US 6,515,671 [Method, apparatus and article of manufacture for a vertex attribute buffer in a graphics processor](https://patents.google.com/patent/US6515671B1)|
 |      |09/455,305 |12/06/1999|01/07/2003|US 6,504,542 [Method, apparatus and article of manufacture for area rasterization using sense points](https://patents.google.com/patent/US6504542B1)|
