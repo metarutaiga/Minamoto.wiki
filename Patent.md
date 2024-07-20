@@ -2,13 +2,9 @@
 |------|-----------|----------|----------|------|
 |      |09/454,516 |12/06/1999|03/06/2001|US 6,198,488 [Transform, lighting and rasterization system embodied on a single semiconductor platform](https://patents.google.com/patent/US6198488B1)|
 |      |09/456,102 |12/06/1999|03/05/2002|US 6,353,439 [System, method and computer program product for a blending operation in a transform module of a computer graphics pipeline](https://patents.google.com/patent/US6353439B1)|
-|      |
-
-* 09/454,505 Method, Apparatus and Article of Manufacture for Boustrophedonic Rasterization
-* 09/454,516 A Transform,Lighting and Rasterization System Embodied on a Single Semiconductor Platform
-* 09/454,524 Method and Apparatus for a lighting Module in a Graphics Processor
-* 09/454,525 Method, Apparatus and Article of Manufacture for a Vertex Attribute Buffer in a Graphic Processor
-* 09/455,305 Method, Apparatus and Article of Manufacture for Area Rasterization using Sense Points
-* 09/455,728 Method, Apparatus and Article of Manufacture for Clip-less Rasterization using equation-based Traversal
-* 09/456,102 Method, Apparatus and Article of Manufacture for a Transform Module in a Graphics Processor
-* 09/456,104 Method, Apparatus and Article of Manufacture for a Sequencer in a Transform/Lightning Module Capable of Processing Multiple Independent Execution Threads
+|      |09/454,524 |12/06/1999|07/09/2002|US 6,417,851 [Method and apparatus for lighting module in a graphics processor](https://patents.google.com/patent/US6417851B1)|
+|      |09/455,305 |12/06/1999|01/07/2003|US 6,504,542 [Method, apparatus and article of manufacture for area rasterization using sense points](https://patents.google.com/patent/US6504542B1)|
+|      |09/454,525 |12/06/1999|02/04/2003|US 6,515,671 [Method, apparatus and article of manufacture for a vertex attribute buffer in a graphics processor](https://patents.google.com/patent/US6515671B1)|
+|      |09/456,104 |12/06/1999|06/03/2003|US 6,573,900 [Method, apparatus and article of manufacture for a sequencer in a transform/lighting module capable of processing multiple independent execution threads](https://patents.google.com/patent/US6573900B1)|
+|      |09/454,505 |12/06/1999|11/18/2003|US 6,650,325 [Method, apparatus and article of manufacture for boustrophedonic rasterization](https://patents.google.com/patent/US6650325B1)|
+|      |09/455,728 |12/06/1999|07/20/2004|US 6,765,575 [Clip-less rasterization using line equation-based traversal](https://patents.google.com/patent/US6765575B1)|
