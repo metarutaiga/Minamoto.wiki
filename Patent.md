@@ -1,3 +1,9 @@
+## ATI
+|Target|Application|Filed     |Date      |Patent|
+|------|-----------|----------|----------|------|
+|R100  |09/556,472 |04/21/2000|05/04/2004|US 6,731,294 [Vector engine with pre-accumulation buffer and method therefore](https://patents.google.com/patent/US6731294B1)
+
+## NVIDIA
 |Target|Application|Filed     |Date      |Patent|
 |------|-----------|----------|----------|------|
 |      |09/273,826 |03/22/1999|01/30/2001|US 6,181,352 [Graphics pipeline selectively providing multiple pixels or multiple textures](https://patents.google.com/patent/US6181352B1)|
