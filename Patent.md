@@ -1,7 +1,9 @@
 ## ATI
 |Target|Application|Filed     |Date      |Patent|
 |------|-----------|----------|----------|------|
+|R100  |09/552,931 |04/20/2000|04/22/2003|US 6,552,733 [Configurable vertex blending circuit and method therefore](https://patents.google.com/patent/US6552733B1)
 |R100  |09/556,472 |04/21/2000|05/04/2004|US 6,731,294 [Vector engine with pre-accumulation buffer and method therefore](https://patents.google.com/patent/US6731294B1)
+|R100  |09/556/474 |04/21/2000|10/07/2003|US 6,630,935 [Geometric engine including a computational module for use in a video graphics controller](https://patents.google.com/patent/US6630935B1)
 
 ## NVIDIA
 |Target|Application|Filed     |Date      |Patent|
