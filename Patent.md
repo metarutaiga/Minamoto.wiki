@@ -30,3 +30,8 @@
 |      |09/885,382 |06/19/2001|03/22/2005|US 6,870,540 [System, method and computer program product for a programmable pixel processing model with instruction set](https://patents.google.com/patent/US6870540B1)|
 |      |09/960,630 |09/20/2001|01/18/2005|US 6,844,880 [System, method and computer program product for an improved programmable vertex processing model with instruction set](https://patents.google.com/patent/US6844880B1)|
 |      |09/977,522 |10/12/2001|12/16/2003|US 6,664,963 [System, method and computer program product for programmable shading using pixel shaders](https://patents.google.com/patent/US6664963B1)|
+
+## S3
+|Target|Application|Filed     |Date      |Patent|
+|------|-----------|----------|----------|------|
+|      |09/691,644 |10/18/2000|08/26/2003|US 6,611,265 [Multi-stage fixed cycle pipe-lined lighting equation evaluator](https://patents.google.com/patent/US6611265B1)
