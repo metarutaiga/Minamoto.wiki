@@ -1,3 +1,8 @@
+## 3DLabs
+|Target|Application|Filed     |Date      |Patent|
+|------|-----------|----------|----------|------|
+|Gamma |09/353,420 |07/15/1999|06/10/2003|US 6,577,316 [Wide instruction word graphics processor](https://patents.google.com/patent/US6577316B2)
+
 ## ATI
 |Target|Application|Filed     |Date      |Patent|
 |------|-----------|----------|----------|------|
